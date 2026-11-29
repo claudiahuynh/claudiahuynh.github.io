@@ -1,18 +1,24 @@
-name: "Website!"
+name: "My An (Claudia) Huynh"
 output_dir: "."
 navbar:
-  title: "Home"
+  title: "My An (Claudia) Huynh"
   right:
-    - text: "About"
+    - text: "Research"
+      href: research.html
+    - text: "Posters"
+      href: posters.html
+    - text: "CV"
       href: about.html
     - text: "Dashboard"
       href: dashboard1.html
     - icon: fa-envelope fa-lg
-      href: mailto:<mh4589@cumc.columbia.edu>
+      href: mailto:mh4589@cumc.columbia.edu
     - icon: fa-github fa-lg
-      href: http://github.com/claudiahuynh/
+      href: https://github.com/claudiahuynh/
     - icon: fa-linkedin fa-lg
-      href: https://www.linkedin.com/in/claudiahuynh/ 
+      href: https://www.linkedin.com/in/claudiahuynh/
 output:
   html_document:
     theme: cosmo
+    css: styles.css
+    highlight: textmate

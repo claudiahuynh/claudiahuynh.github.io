@@ -1,71 +1,77 @@
 ---
-title: "Resume"
-output: 
+title: "CV"
+pagetitle: "CV · My An (Claudia) Huynh"
+output:
   html_document:
-    toc: true
-    toc_float: true
+    toc: false
 ---
 
-## **Education**
+<div class="page-head">
+<h1>CV</h1>
+<p>Biostatistics researcher based in New York, NY.</p>
+</div>
 
-**University of California - San Diego**		  	
-B.S Neurobiology, *magna cum laude*  
-Cumulative GPA: 3.93/4.00 
+## Education
 
-## **Skills**
-  * **Data analysis**: R, Microsoft Office, SAS, JMP. 
-  * **Laboratory skills**: molecular & cell biology, biochemistry, analytical chemistry and histology     
-  * **Business Analytics**: A/B testing, KPI analysis
+<div class="entry">
+<div class="head"><span class="org">Columbia University</span><span class="when">2024 – 2026</span></div>
+<div class="pos">M.S. Biostatistics, Theory and Methods</div>
+Capstone: cell–cell communication inference by integrating scRNA-seq and spatial transcriptomics data.
+</div>
 
+<div class="entry">
+<div class="head"><span class="org">University of California, San Diego</span><span class="when">2019 – 2023</span></div>
+<div class="pos">B.S. Neurobiology, *magna cum laude* · Phi Beta Kappa</div>
+</div>
 
-## **Professional Experiences**
-**Therapeutic Approach to Growth, San Diego** 						
-***Registered Behavior Technician***		
+## Research experience
 
-  * Sharpen interpersonal skills and communication skills with children with autism and family members using Applied Behavior Analysis (ABA) and Relationship Development Intervention (RDI) approaches; explain clinical information in a non-clinical manner to family members to support their involvement in their children’s progress in behavior therapy.
-  
-  * Strengthen skills in behavior analysis, problem solving and clinical data documentation.
+<div class="entry">
+<div class="head"><span class="org">Yiqun Chen Lab, Johns Hopkins University</span><span class="when">May 2026 – present</span></div>
+<div class="pos">Biostatistics Research Assistant</div>
 
-**Aquillius Corporation, San Diego** 							
-***Project Associate***		  
-  * Served as a liaison between cross-functional parties including R&D, engineering and manufacturing and maintained consistent communication with SME’s by coordinating meetings and preparing agendas.    
-  * Developed project charter, project scope and project management plan to move the project from planning stage to executing stage.   
-  * Tracked project expenses, created purchase orders, tracked invoices and identified areas for cost optimization.    
+- Led design, manuscript writing and revision for a benchmark of coding agents on spatial transcriptomics tasks (cell–cell communication inference and spatial clustering).
+- Designed a comparison of five AI agents for perturbation response prediction across four Perturb-seq cell lines.
+</div>
 
-## **Research**
+<div class="entry">
+<div class="head"><span class="org">Shuang Wang Lab, Columbia University</span><span class="when">May 2025 – present</span></div>
+<div class="pos">Biostatistics Research Assistant</div>
 
-**The Maximov Lab - Scripps Research, San Diego** 				
-***Laboratory Intern*** 								      
+- Integration of scRNA-seq with spatial transcriptomics (10x Visium, MERFISH) to recover cell locations for cell–cell communication inference.
+- Benchmarking CCC methods (CellChat, CellPhoneDB, SpaTalk, SpaOTsc) across scoring definitions and permutation null models.
+</div>
 
-  * Performed immunohistochemistry staining, confocal imaging, DNA extraction, molecular cloning (SnapGene), perfusion, vibratome brain slicing, genotyping, and mammalian cell culture to research the role of class IIa Histone Deacetylase 4 in learning and memory.
-  
-  * Gained hands-on experience with standard laboratory instrumentation including PCR, centrifugation, DNA quantitation, gel documentation systems and liquid handling.
-  * Implemented an experimental project to study the mechanisms of alternative splicing of the voltage-gated sodium channel gene, analyzed and interpreted results and provided clear communication of data in weekly lab meetings.
+<div class="entry">
+<div class="head"><span class="org">SNF Center for Precision Psychiatry</span><span class="when">Dec 2024 – May 2026</span></div>
+<div class="pos">Biostatistics Research Assistant</div>
 
-**The Zou Lab - UC San Diego, San Diego** 		
-***Undergraduate laboratory volunteer***
+- Representation learning (VAE, autoencoders) on whole-genome sequencing data combined with supervised learning to predict psychosis risk.
+</div>
 
-  * Researched the impacts of ketamine on alleviating rodents' depressive behavior under Dr. Andiara Espindola De Freitas' project
-  * Gained hands-on experience with laboratory techniques including PCR, gel electrophoresis, cryo brain slicing, transcardial perfusions and dissection; assisted stereotaxic surgery procedures.
+<div class="entry">
+<div class="head"><span class="org">Earlier lab experience</span><span class="when">before 2023</span></div>
 
-**Anatomical HistoPathology Lab - University of Medicine and Pharmacy HCMC, Ho Chi Minh City**
-***Laboratory Intern***	
-  * Performed anatomical pathology procedures including tissue fixation, histopathology and tumor selection, tissue embedding and grossing, H&E staining and cell block on 400+ patients samples per day. 
+- **Maximov Lab, Scripps Research**: laboratory intern studying HDAC4 in learning and memory.
+- **Zou Lab, UC San Diego**: undergraduate volunteer on ketamine and depressive-like behavior in rodents.
+- **Anatomical Histopathology Lab, University of Medicine and Pharmacy, Ho Chi Minh City**: laboratory intern.
+</div>
 
-## **Leadership**
-**Viets for Change**			
-**Co-founder, Project Manager**
-  *Led a team of 50+ members of content creators, translators, designers and social media managers to deliver 200+ educational posts on Instagram with 30+ social justice topics.
+## Publications
 
-## **Awards**
-UC San Diego Magna Cum Laude 2023
+- Hsu C-C, Gao S, Shah V, Palczikowski J, Quiiroles LO, **Huynh MA**, Wang S, Adeshara T, Maegdefessel L, Tall A, Jelic S. The effects of obstructive sleep apnea on endothelial barrier integrity. *Circulation*.
 
-## **Presentation** 
-Mathematical modeling using SIR and PSQ models to predict mortality rates from the prevalence of smoking in Vietnam (2019).
+## Presentations
 
-## **Certificates**
-  * Certified Associate in Project Management (CAPM)
-  
-  * Registered Behavior Technician
+- **Machine Learning in Computational Biology (MLCB) 2026.** *Expressed but not differentiated: coding agents on spatial transcriptomics pipelines.* Poster. [View](posters.html)
+- **American Society of Human Genetics (ASHG) 2026.** *Evaluating the impact of spatial cell–cell communication definitions on ligand–receptor inference.* Poster. [View](posters.html)
 
+## Awards and honors
 
+- Narrative 2 Numbers Hackathon, "Most Public Health Impact"
+- UC San Diego, *magna cum laude* (2023)
+- Phi Beta Kappa
+
+## Skills
+
+<span class="pill">R</span><span class="pill">Python</span><span class="pill">PyTorch</span><span class="pill">TensorFlow</span><span class="pill">SAS</span><span class="pill">single-cell & spatial genomics</span><span class="pill">causal inference</span><span class="pill">representation learning</span>

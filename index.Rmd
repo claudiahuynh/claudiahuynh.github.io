@@ -1,19 +1,63 @@
 ---
-title: "Claudia Huynh"
-output: 
+title: "My An (Claudia) Huynh"
+pagetitle: "My An (Claudia) Huynh"
+output:
   html_document:
-    toc: true
-    toc_float: true
+    toc: false
 ---
 
-# Introduction  
+<div class="hero">
+<div>
+<h1>My An (Claudia) Huynh</h1>
+<div class="role">Biostatistics researcher · spatial transcriptomics, cell–cell communication, and AI agents for biology</div>
+<div class="links">
+<a href="about.html">CV</a>
+<a href="posters.html">Posters</a>
+<a href="https://github.com/claudiahuynh/">GitHub</a>
+<a href="https://www.linkedin.com/in/claudiahuynh/">LinkedIn</a>
+<a href="mailto:mh4589@cumc.columbia.edu">Email</a>
+</div>
+</div>
+</div>
 
-My name is My An Huynh. I graduated with a B.S in Neurobiology from UC San Diego in 2023 and I am currently pursuing my Masters in Biostatistics at Columbia University. 
+I work on statistical methods for single-cell and spatial genomics. Most of my research asks how much we can trust the answers our tools give us: whether cell–cell communication methods agree with each other, how scoring choices and null models shape what they find, and whether AI coding agents can carry out real spatial genomics analyses.
+
+I'm a research assistant in the Yiqun Chen Lab at Johns Hopkins and the Shuang Wang Lab at Columbia. I received my M.S. in Biostatistics (Theory and Methods) from Columbia University in 2026 and my B.S. in Neurobiology from UC San Diego in 2023.
+
+## Current work
+
+- **Coding agents for spatial transcriptomics.** A benchmark of how AI coding agents handle spatial clustering and cell–cell communication inference: which methods they choose, how they run them, and where they fail.
+- **Coding agents for perturbation response prediction.** Comparing AI agents across Perturb-seq cell lines with gene- and pathway-level metrics.
+- **Benchmarking spatial cell–cell communication.** How cell-location recovery and the definition of a CCC score change which ligand–receptor interactions look significant.
+
+More on the [Research](research.html) page.
+
+## Recent posters
+
+<div class="card-grid">
+
+<div class="card">
+<a class="thumb" href="images/posters/mlcb2026_coding_agents.png"><img src="images/posters/mlcb2026_coding_agents_thumb.png" alt="MLCB 2026 poster: Expressed but not differentiated" loading="lazy"></a>
+<div class="body">
+<span class="venue">MLCB 2026</span>
+<div class="ctitle">Expressed but not differentiated: coding agents on spatial transcriptomics pipelines</div>
+<div class="actions"><a href="posters.html">Details</a><a href="images/posters/mlcb2026_coding_agents.png">Full poster</a></div>
+</div>
+</div>
+
+<div class="card">
+<a class="thumb" href="images/posters/ashg2026_ccc_benchmark.png"><img src="images/posters/ashg2026_ccc_benchmark_thumb.png" alt="ASHG 2026 poster: Benchmarking cell-location recovery and spatial ligand–receptor inference" loading="lazy"></a>
+<div class="body">
+<span class="venue">ASHG 2026</span>
+<div class="ctitle">Benchmarking cell-location recovery and spatial ligand–receptor inference</div>
+<div class="actions"><a href="posters.html">Details</a><a href="images/posters/ashg2026_ccc_benchmark.png">Full poster</a></div>
+</div>
+</div>
+
+</div>
+
+## Outside of work
 
 I have a cat. Here's my cat.
-<br>
-<img src="images/dani.jpg" style="width:75%">
 
-<br>
-Click [here](about.html) to see my professional experiences.
-
+<div class="cat"><img src="images/dani_web.jpg" alt="My cat" loading="lazy"></div>

@@ -1,0 +1,38 @@
+---
+title: "Posters"
+pagetitle: "Posters · My An (Claudia) Huynh"
+output:
+  html_document:
+    toc: false
+---
+
+<div class="page-head">
+<h1>Posters</h1>
+<p>Click a poster to open the full-size image.</p>
+</div>
+
+<div class="card-grid">
+
+<div class="card">
+<a class="thumb" href="images/posters/mlcb2026_coding_agents.png" target="_blank"><img src="images/posters/mlcb2026_coding_agents_thumb.png" alt="MLCB 2026 poster: Expressed but not differentiated" loading="lazy"></a>
+<div class="body">
+<span class="venue">MLCB 2026</span>
+<div class="ctitle">Expressed but not differentiated: steering agents improves package adoption but not outcomes for spatial genomics</div>
+<div class="authors"><b>My An (Claudia) Huynh</b>*, Ryan Yue*, Yiqun Chen · *equal contribution</div>
+<div class="summary">We ran coding agents on 34 spatial clustering datasets and 10 cell–cell communication datasets. Giving them preinstalled methods and expert instructions made them use specialized packages far more often, but accuracy did not improve. Most failures happened while running the analysis, not when choosing it.</div>
+<div class="actions"><a href="images/posters/mlcb2026_coding_agents.png" target="_blank">Full poster (PNG)</a></div>
+</div>
+</div>
+
+<div class="card">
+<a class="thumb" href="images/posters/ashg2026_ccc_benchmark.png" target="_blank"><img src="images/posters/ashg2026_ccc_benchmark_thumb.png" alt="ASHG 2026 poster: Benchmarking cell-location recovery and spatial ligand–receptor inference" loading="lazy"></a>
+<div class="body">
+<span class="venue">ASHG 2026</span>
+<div class="ctitle">Benchmarking cell-location recovery and spatial ligand–receptor inference</div>
+<div class="authors"><b>My An Huynh</b>*, Jihyun Kim*, Shuang Wang · *equal contribution</div>
+<div class="summary">Using mouse brain MERFISH data, we compare methods that recover cell locations for scRNA-seq and four spatial cell–cell communication scores (CellPhoneDB, CellChat, SpaTalk, SpaOTsc). Cell-type and coordinate permutation nulls answer different questions, and the score definition and null model together decide which interactions look significant.</div>
+<div class="actions"><a href="images/posters/ashg2026_ccc_benchmark.png" target="_blank">Full poster (PNG)</a></div>
+</div>
+</div>
+
+</div>

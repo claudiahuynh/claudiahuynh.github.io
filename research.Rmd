@@ -1,0 +1,60 @@
+---
+title: "Research"
+pagetitle: "Research · My An (Claudia) Huynh"
+output:
+  html_document:
+    toc: false
+---
+
+<div class="page-head">
+<h1>Research</h1>
+<p>Statistical methods for single-cell and spatial genomics, and how well AI agents can do this kind of analysis.</p>
+</div>
+
+## AI agents for computational biology
+
+<div class="entry">
+<div class="head"><span class="org">Coding agents for spatial transcriptomics</span><span class="when">Yiqun Chen Lab, Johns Hopkins · 2026–</span></div>
+
+I led the design and writing of a benchmark that runs AI coding agents on two spatial transcriptomics tasks: spatial clustering and cell–cell communication (CCC) inference. We look at which methods agents pick, how they run them, and how they interpret results, to find where agent-driven analyses break down. Steering agents toward specialized packages changed what they used but not how accurate they were. [Poster (MLCB 2026)](posters.html)
+
+<span class="pill">spatial clustering</span><span class="pill">CCC inference</span><span class="pill">LLM agents</span><span class="pill">benchmarking</span>
+</div>
+
+<div class="entry">
+<div class="head"><span class="org">Coding agents for perturbation response prediction</span><span class="when">Yiqun Chen Lab, Johns Hopkins · 2026–</span></div>
+
+A comparison of five AI agents across four Perturb-seq cell lines, scored with gene- and pathway-level metrics. The best workflows brought in outside biological data and used validation to refine their models.
+
+<span class="pill">Perturb-seq</span><span class="pill">LLM agents</span><span class="pill">evaluation</span>
+</div>
+
+## Spatial cell–cell communication
+
+<div class="entry">
+<div class="head"><span class="org">Benchmarking cell-location recovery and spatial ligand–receptor inference</span><span class="when">Shuang Wang Lab, Columbia · 2025–</span></div>
+
+Single-cell RNA-seq loses where cells sit in the tissue. This project compares methods that recover cell locations by integrating scRNA-seq with spatial data (10x Visium, MERFISH), and asks how much four CCC methods (CellChat, CellPhoneDB, SpaTalk, SpaOTsc) agree: in overall strength, in what they prioritize under two permutation nulls, and in how sensitive their scores are to cell-type and neighborhood enrichment. [Poster (ASHG 2026)](posters.html)
+
+<span class="pill">MERFISH</span><span class="pill">ligand–receptor</span><span class="pill">permutation tests</span>
+</div>
+
+## Earlier work
+
+<div class="entry">
+<div class="head"><span class="org">Psychosis risk from whole-genome sequencing</span><span class="when">SNF Center for Precision Psychiatry · 2024–2026</span></div>
+
+Representation learning (VAEs and autoencoders in PyTorch and TensorFlow) combined with supervised models to predict psychosis risk.
+</div>
+
+<div class="entry">
+<div class="head"><span class="org">Course projects</span><span class="when">Columbia · 2025</span></div>
+
+- VAE-based representation learning to recover cell locations in scRNA-seq (brain MERFISH).
+- Causal network inference (PC and GES) of estrogen and MAPK pathways in Luminal A vs. Luminal B breast cancer.
+- Network-enhanced prioritization of breast cancer genes from TCGA methylation data with DiSNEP.
+</div>
+
+## Publications
+
+- Hsu C-C, Gao S, Shah V, Palczikowski J, Quiiroles LO, **Huynh MA**, Wang S, Adeshara T, Maegdefessel L, Tall A, Jelic S. The effects of obstructive sleep apnea on endothelial barrier integrity. *Circulation*.
