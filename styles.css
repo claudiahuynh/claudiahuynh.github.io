@@ -38,6 +38,7 @@ ul li { margin-bottom: 4px; }
 
 /* ---- Hero ---- */
 .hero { display: flex; gap: 32px; align-items: center; margin: 18px 0 8px; }
+.hero .avatar { width: 210px; height: 245px; object-fit: cover; border-radius: 16px; box-shadow: 0 6px 20px rgba(31,42,55,.12); flex-shrink: 0; }
 .hero h1 { font-size: 40px; margin: 0 0 6px; }
 .hero .role { font-size: 18px; color: var(--muted); margin-bottom: 14px; }
 .hero .links a {
