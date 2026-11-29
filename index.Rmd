@@ -40,7 +40,7 @@ More on the [Research](research.html) page.
 <a class="thumb" href="images/posters/mlcb2026_coding_agents.png"><img src="images/posters/mlcb2026_coding_agents_thumb.png" alt="MLCB 2026 poster: Expressed but not differentiated" loading="lazy"></a>
 <div class="body">
 <span class="venue">MLCB 2026</span>
-<div class="ctitle">Expressed but not differentiated: coding agents on spatial transcriptomics pipelines</div>
+<div class="ctitle">Expressed but not differentiated: steering agents improves package adoption but not outcomes for spatial genomics</div>
 <div class="actions"><a href="posters.html">Details</a><a href="images/posters/mlcb2026_coding_agents.png">Full poster</a></div>
 </div>
 </div>
