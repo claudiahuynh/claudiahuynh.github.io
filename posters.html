@@ -314,11 +314,13 @@ adoption but not outcomes for spatial genomics
 contribution
 </div>
 <div class="summary">
-We ran coding agents on 34 spatial clustering datasets and 10 cell–cell
-communication datasets. Giving them preinstalled methods and expert
-instructions made them use specialized packages far more often, but
-accuracy did not improve. Most failures happened while running the
-analysis, not when choosing it.
+We benchmarked AI coding agents on 34 spatial clustering datasets and 10
+cell–cell communication datasets. We look at whether giving agents
+preinstalled methods and expert instructions changes which tools they
+use and how accurate they are, to find where human guidance still
+matters. Steering made agents adopt specialized packages far more often,
+but accuracy stayed flat, and most failures happened while running the
+analysis.
 </div>
 <div class="actions">
 <a href="images/posters/mlcb2026_coding_agents.png" target="_blank">Full
@@ -339,11 +341,13 @@ inference
 contribution
 </div>
 <div class="summary">
-Using mouse brain MERFISH data, we compare methods that recover cell
-locations for scRNA-seq and four spatial cell–cell communication scores
-(CellPhoneDB, CellChat, SpaTalk, SpaOTsc). Cell-type and coordinate
-permutation nulls answer different questions, and the score definition
-and null model together decide which interactions look significant.
+We benchmarked cell-location recovery methods and four spatial cell–cell
+communication scores (CellPhoneDB, CellChat, SpaTalk, SpaOTsc) on mouse
+brain MERFISH data. We look at how each score definition and permutation
+null changes which ligand–receptor interactions look significant, to
+connect tool outputs to the biological questions behind them. Cell-type
+and coordinate shuffles prioritized different interactions, so the null
+model decides what counts as a hit.
 </div>
 <div class="actions">
 <a href="images/posters/ashg2026_ccc_benchmark.png" target="_blank">Full
