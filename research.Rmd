@@ -34,7 +34,7 @@ I designed a benchmark that runs five AI coding agents on predicting how cells r
 <div class="entry">
 <div class="head"><span class="org">Benchmarking cell-location recovery and spatial ligand–receptor inference</span><span class="when">Shuang Wang Lab, Columbia · 2025–</span></div>
 
-I led a benchmark of methods that recover cell locations for scRNA-seq and of four spatial cell–cell communication (CCC) methods: CellPhoneDB, CellChat, SpaTalk and SpaOTsc. We look at how recovered locations affect downstream CCC, and how each method's score definition and permutation null shape which ligand–receptor pairs come out significant, to help biologists pick the right tool for their question. Shuffling cell types and shuffling coordinates prioritized different interactions, so the choice of null decides whether top hits reflect cell-type specificity or spatial proximity. [Poster (ASHG 2026)](posters.html)
+I led a benchmark of methods that recover cell locations for scRNA-seq and of four spatial cell–cell communication (CCC) methods: CellPhoneDB, CellChat, SpaTalk and SpaOTsc. We look at how recovered locations affect downstream CCC, and how each method's score definition and permutation null shape which ligand–receptor pairs come out significant, to help biologists pick the right tool for their question. Shuffling cell types and shuffling coordinates prioritized different interactions, so the choice of null decides whether significant interactions reflect cell-type specificity or spatial proximity. [Poster (ASHG 2026)](posters.html)
 
 <span class="pill">MERFISH</span><span class="pill">ligand–receptor</span><span class="pill">permutation tests</span>
 </div>
